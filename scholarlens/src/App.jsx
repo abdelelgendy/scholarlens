@@ -1,3 +1,10 @@
+import Header from "./Header";
+
 export default function App() {
-  return <h1>ScholarLens</h1>;
+  return (
+    <Header 
+    title= "ScholarLens"
+    />
+    
+  );
 }
