@@ -1,3 +1,5 @@
+import { useState } from "react";
+
 export default function SearchBox(){
     return(
         <div>
@@ -5,4 +7,7 @@ export default function SearchBox(){
         </div>
 
     )
+}
+function SearchBox(){
+
 }
